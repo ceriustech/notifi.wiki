@@ -3,9 +3,9 @@
 **Week 1-2: Core Development**
 * **Day 1-3**: User Authentication
 * **Task**: Set up sign-up and login functionality using email, Google, or social media.
-* **Technology**: Firebase Authentication.
-* **Deliverables**: Functional sign-up and login pages, basic user profile creation.
-* Focus on Execution: Ensure seamless and secure sign-up/login process.
+* * **Technology**: Firebase Authentication.
+* * **Deliverables**: Functional sign-up and login pages, basic user profile creation.
+* * **Focus on Execution**: Ensure seamless and secure sign-up/login process.
 
 Day 4-7: Dashboard and Search
 Task: Develop the dashboard to display an overview of trending political topics, recent legislative votes, and a search bar for finding politicians.
