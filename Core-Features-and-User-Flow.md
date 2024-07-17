@@ -2,18 +2,23 @@
 
 ## Sign-Up and Onboarding
 **User Action**: Alex downloads the Notifi app from the App Store/Google Play or visits the website.
+
 **Functionality**:
 **Sign-Up**: Alex can sign up using his email, Google, or social media accounts.
+
 **Onboarding**: A brief tutorial explains the main features of Notifi, highlighting how to search for politicians, compare stances, and set up notifications.
 
 ## Dashboard
 **User Action**: After signing in, Alex lands on the dashboard.
+
 **Functionality**:
 **Overview**: Alex sees a summary of trending political topics, recent legislative votes, and featured politicians.
+
 **Search Bar**: Prominently placed, allowing Alex to search for politicians by name, state, or office.
 
 ## Search and Explore Politicians
 **User Action**: Alex uses the search bar to look up a specific politician, for example, "Senator Jane Doe."
+
 **Functionality**:
 **Profile Page**: Detailed profile of Senator Jane Doe, including:
 **Basic Info**: Name, office, party affiliation, contact information.
@@ -24,12 +29,14 @@
 
 ## Compare Politicians
 **User Action**: Alex wants to compare the stances of two politicians.
+
 **Functionality**:
 **Comparison Tool**: Alex selects two or more politicians to compare.
 **Side-by-Side View**: Displays their stances on various issues, recent votes, and endorsements in a side-by-side format for easy comparison.
 
 ## Track Legislation
 **User Action**: Alex is interested in a particular bill or piece of legislation.
+
 **Functionality**:
 **Legislation Search**: Alex can search for bills by name, number, or keywords.
 **Bill Details**: Each bill’s page includes:
@@ -40,6 +47,7 @@
 
 ## Notifications and Alerts
 **User Action**: Alex sets up notifications for his preferred politicians and issues.
+
 **Functionality**:
 **Custom Alerts**: Alex can choose to receive notifications about:
 **New Votes**: When a tracked politician votes on new legislation.
@@ -49,6 +57,7 @@
 
 ## Local Market Insights
 **User Action**: Alex wants to understand how political stances and legislative actions impact his local market.
+
 **Functionality**:
 **Local Insights**: Customized data on how national politics affect local issues.
 **Local Voting Trends**: Data on how local politicians align with national trends.
