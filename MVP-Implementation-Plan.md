@@ -1,6 +1,6 @@
 # Comprehensive Implementation Plan for Notifi’s MVP
 
-Week 1-2: Core Development
+**Week 1-2: Core Development**
 Day 1-3: User Authentication
 Task: Set up sign-up and login functionality using email, Google, or social media.
 
