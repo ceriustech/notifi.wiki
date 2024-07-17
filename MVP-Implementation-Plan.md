@@ -7,24 +7,24 @@
 * * **Deliverables**: Functional sign-up and login pages, basic user profile creation.
 * * **Focus on Execution**: Ensure seamless and secure sign-up/login process.
 
-Day 4-7: Dashboard and Search
-Task: Develop the dashboard to display an overview of trending political topics, recent legislative votes, and a search bar for finding politicians.
+**Day 4-7: Dashboard and Search**
+* **Task**: Develop the dashboard to display an overview of trending political topics, recent legislative votes, and a search bar for finding politicians.
+* * **Technology**: React.js for the frontend, with state management using Context API.
+* * **Deliverables**: Basic dashboard layout, functional search bar.
+* * **Focus on Usefulness**: Make the dashboard intuitive and informative.
 
-Technology: React.js for the frontend, with state management using Context API.
-Deliverables: Basic dashboard layout, functional search bar.
-Focus on Usefulness: Make the dashboard intuitive and informative.
-Day 8-12: Politician Profiles
-Task: Create detailed profiles for politicians, including basic info, voting records, and stances on key issues.
+**Day 8-12: Politician Profiles**
+* **Task**: Create detailed profiles for politicians, including basic info, voting records, and stances on key issues.
+* * **Technology**: Backend API endpoints in Node.js, MongoDB/PostgreSQL for storing profile data.
+* * **Deliverables**: API for politician profiles, frontend components to display profiles.
+* * **Focus on Remarkability**: Ensure profiles are comprehensive and visually appealing.
 
-Technology: Backend API endpoints in Node.js, MongoDB/PostgreSQL for storing profile data.
-Deliverables: API for politician profiles, frontend components to display profiles.
-Focus on Remarkability: Ensure profiles are comprehensive and visually appealing.
-Day 13-14: Track Legislation
-Task: Implement search functionality for bills and display detailed information, including summaries, sponsor info, voting history, and status updates.
+**Day 13-14: Track Legislation**
+* **Task**: Implement search functionality for bills and display detailed information, including summaries, sponsor info, voting history, and status updates.
+* **Technology**: Extend backend API to handle bill searches, create frontend components to display bill details.
+* **Deliverables**: Functional bill search and detail pages.
+* **Focus on Usefulness**: Provide detailed and easily accessible legislative information.
 
-Technology: Extend backend API to handle bill searches, create frontend components to display bill details.
-Deliverables: Functional bill search and detail pages.
-Focus on Usefulness: Provide detailed and easily accessible legislative information.
 Week 3: AI Integration
 Day 15-19: Sentiment Analysis
 Task: Integrate sentiment analysis to gauge public sentiment from social media, news articles, and public statements.
