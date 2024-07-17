@@ -17,7 +17,7 @@
   * **Deliverables**: API for politician profiles, frontend components to display profiles.
   * **Focus on Remarkability**: Ensure profiles are comprehensive and visually appealing.
 
-**Day 13-14: Track Legislation**
+* **Day 13-14: Track Legislation**
 * **Task**: Implement search functionality for bills and display detailed information, including summaries, sponsor info, voting history, and status updates.
   * **Technology**: Extend backend API to handle bill searches, create frontend components to display bill details.
   * **Deliverables**: Functional bill search and detail pages.
@@ -30,7 +30,7 @@
   * **Deliverables**: Backend service for sentiment analysis, UI components to display sentiment scores.
   * **Focus on Creativity and Impactfulness**: Highlight unique insights and their potential societal impact.
 
-**Day 20-23: Personalized Recommendations**
+* **Day 20-23: Personalized Recommendations**
 * **Task**: Implement AI for personalized content recommendations based on user preferences and behavior.
   * Technology: Machine learning models or rule-based algorithms, integrate with backend services.
   * Deliverables: Recommendation engine, personalized content display on the dashboard.
