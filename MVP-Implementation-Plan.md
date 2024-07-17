@@ -6,14 +6,12 @@
   * **Technology**: Firebase Authentication.
   * **Deliverables**: Functional sign-up and login pages, basic user profile creation.
   * **Focus on Execution**: Ensure seamless and secure sign-up/login process.
-
-**Day 4-7: Dashboard and Search**
+* **Day 4-7: Dashboard and Search**
 * **Task**: Develop the dashboard to display an overview of trending political topics, recent legislative votes, and a search bar for finding politicians.
   * **Technology**: React.js for the frontend, with state management using Context API.
   * **Deliverables**: Basic dashboard layout, functional search bar.
   * **Focus on Usefulness**: Make the dashboard intuitive and informative.
-
-**Day 8-12: Politician Profiles**
+* **Day 8-12: Politician Profiles**
 * **Task**: Create detailed profiles for politicians, including basic info, voting records, and stances on key issues.
   * **Technology**: Backend API endpoints in Node.js, MongoDB/PostgreSQL for storing profile data.
   * **Deliverables**: API for politician profiles, frontend components to display profiles.
