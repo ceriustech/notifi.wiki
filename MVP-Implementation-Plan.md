@@ -14,7 +14,7 @@
   * **Focus on Usefulness**: Make the dashboard intuitive and informative.
 
 **Day 8-12: Politician Profiles**
-  * **Task**: Create detailed profiles for politicians, including basic info, voting records, and stances on key issues.
+* **Task**: Create detailed profiles for politicians, including basic info, voting records, and stances on key issues.
   * **Technology**: Backend API endpoints in Node.js, MongoDB/PostgreSQL for storing profile data.
   * **Deliverables**: API for politician profiles, frontend components to display profiles.
   * **Focus on Remarkability**: Ensure profiles are comprehensive and visually appealing.
