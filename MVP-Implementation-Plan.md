@@ -56,14 +56,14 @@
 
 ## Execution Timeline
 * **Week 1-2: Core Development**
-  * Day 1-3: User Authentication
-  * Day 4-7: Dashboard and Search
-  * Day 8-12: Politician Profiles
-  * Day 13-14: Track Legislation
+  * **Day 1-3**: User Authentication
+  * **Day 4-7**: Dashboard and Search
+  * **Day 8-12**: Politician Profiles
+  * **Day 13-14**: Track Legislation
 * **Week 3: AI Integration**
-  * Day 15-19: Sentiment Analysis
-  * Day 20-23: Personalized Recommendations
+  * **Day 15-19**: Sentiment Analysis
+  * **Day 20-23**: Personalized Recommendations
 * **Week 4: Testing and Refinement**
-  * Day 24-26: Bug Fixes
-  * Day 27-28: User Feedback and Adjustments
-  * Day 29-30: Final Touches and Submission Preparation
+  * **Day 24-26**: Bug Fixes
+  * **Day 27-28**: User Feedback and Adjustments
+  * **Day 29-30**: Final Touches and Submission Preparation
