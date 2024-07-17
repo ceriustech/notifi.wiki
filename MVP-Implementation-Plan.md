@@ -3,9 +3,9 @@
 **Week 1-2: Core Development**
 * **Day 1-3**: User Authentication
 * **Task**: Set up sign-up and login functionality using email, Google, or social media.
-* * **Technology**: Firebase Authentication.
-* * **Deliverables**: Functional sign-up and login pages, basic user profile creation.
-* * **Focus on Execution**: Ensure seamless and secure sign-up/login process.
+1. **Technology**: Firebase Authentication.
+1. **Deliverables**: Functional sign-up and login pages, basic user profile creation.
+1. **Focus on Execution**: Ensure seamless and secure sign-up/login process.
 
 **Day 4-7: Dashboard and Search**
 * **Task**: Develop the dashboard to display an overview of trending political topics, recent legislative votes, and a search bar for finding politicians.
@@ -21,9 +21,9 @@
 
 **Day 13-14: Track Legislation**
 * **Task**: Implement search functionality for bills and display detailed information, including summaries, sponsor info, voting history, and status updates.
-* **Technology**: Extend backend API to handle bill searches, create frontend components to display bill details.
-* **Deliverables**: Functional bill search and detail pages.
-* **Focus on Usefulness**: Provide detailed and easily accessible legislative information.
+* * **Technology**: Extend backend API to handle bill searches, create frontend components to display bill details.
+* * **Deliverables**: Functional bill search and detail pages.
+* * **Focus on Usefulness**: Provide detailed and easily accessible legislative information.
 
 Week 3: AI Integration
 Day 15-19: Sentiment Analysis
