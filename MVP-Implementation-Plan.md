@@ -1,8 +1,8 @@
 # Comprehensive Implementation Plan for Notifi’s MVP
 
 **Week 1-2: Core Development**
-Day 1-3: User Authentication
-Task: Set up sign-up and login functionality using email, Google, or social media.
+* **Day 1-3**: User Authentication
+* **Task**: Set up sign-up and login functionality using email, Google, or social media.
 
 Technology: Firebase Authentication.
 Deliverables: Functional sign-up and login pages, basic user profile creation.
