@@ -56,15 +56,15 @@ User sets up notification preferences.
 Backend tracks changes in tracked politicians and legislation.
 Notifications are sent to the user based on their preferences.
 3. Database Schema (High-Level)
-User Collection
 
+User Collection
 userId: String
 email: String
 passwordHash: String
 createdAt: DateTime
 preferences: Object
-Politician Collection
 
+Politician Collection
 politicianId: String
 name: String
 office: String
