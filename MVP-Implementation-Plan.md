@@ -6,22 +6,24 @@
   * **Technology**: Firebase Authentication.
   * **Deliverables**: Functional sign-up and login pages, basic user profile creation.
   * **Focus on Execution**: Ensure seamless and secure sign-up/login process.
-* **Day 4-7: Dashboard and Search**
-* **Task**: Develop the dashboard to display an overview of trending political topics, recent legislative votes, and a search bar for finding politicians.
+
+* **Day 4-7: Politician Profiles (Legislative and Executive Branch)**
+* **Task**: Create detailed profiles for politicians, including basic info, voting records, and stances on key issues. Expand to include executive branch profiles (President, Vice President, Cabinet Members).
+  * **Technology**: Backend API endpoints in Node.js, MongoDB/PostgreSQL for storing profile data.
+  * **Deliverables**: API for legislative, judicial, and executive profiles, as well as frontend components to display profiles.
+  * **Focus on Usefulness**: Ensure profiles are comprehensive, visually appealing, and include key actions from the executive branch.
+
+* **Day 8-12: Dashboard and Search**
+* **Task**: Develop the dashboard to display an overview of trending political topics, recent legislative votes, presidential actions, and a search bar for finding politicians and key executive figures.
   * **Technology**: React.js for the frontend, with state management using Context API.
   * **Deliverables**: Basic dashboard layout, functional search bar.
-  * **Focus on Usefulness**: Make the dashboard intuitive and informative.
-* **Day 8-12: Politician Profiles**
-* **Task**: Create detailed profiles for politicians, including basic info, voting records, and stances on key issues.
-  * **Technology**: Backend API endpoints in Node.js, MongoDB/PostgreSQL for storing profile data.
-  * **Deliverables**: API for politician profiles, frontend components to display profiles.
-  * **Focus on Remarkability**: Ensure profiles are comprehensive and visually appealing.
+  * **Focus on Remarkability**: Make the dashboard intuitive and informative, leveraging the profile data from both the legislative and executive branches.
 
-* **Day 13-14: Track Legislation**
-* **Task**: Implement search functionality for bills and display detailed information, including summaries, sponsor info, voting history, and status updates.
-  * **Technology**: Extend backend API to handle bill searches, create frontend components to display bill details.
-  * **Deliverables**: Functional bill search and detail pages.
-  * **Focus on Usefulness**: Provide detailed and easily accessible legislative information.
+* **Day 13-14: Track Legislation and Judicial Cases**
+* **Task**: Implement search functionality for bills, display detailed information, including summaries, sponsor info, voting history, and status updates. Include summaries of key Supreme Court cases and judicial appointments.
+  * **Technology**: Extend backend API to handle bill and case searches, create frontend components to display bill and case details.
+  * **Deliverables**: Functional bill and judicial case search and detail pages.
+  * **Focus on Usefulness**: Provide detailed and easily accessible legislative and judicial information.
 
 **Week 3: AI Integration**
 * **Day 15-19**: Sentiment Analysis
