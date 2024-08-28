@@ -1,11 +1,11 @@
 # Legislative Branch Profiles (Senators, Representatives)
 
 1. ## Basic Information
-**Name**: Full name of the politician.
-**Position**: Title (e.g., Senator, Representative).
-**State/District**: The state or district they represent.
-**Party Affiliation**: Political party (e.g., Democrat, Republican, Independent).
-**Term Information**: Start date, end date, and history of re-election.
+* **Name**: Full name of the politician.
+* **Position**: Title (e.g., Senator, Representative).
+* **State/District**: The state or district they represent.
+* **Party Affiliation**: Political party (e.g., Democrat, Republican, Independent).
+* **Term Information**: Start date, end date, and history of re-election.
 
 2. ## Voting Record
 **Recent Votes**: A list of key votes they have participated in.
