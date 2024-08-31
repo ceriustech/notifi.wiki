@@ -4,9 +4,9 @@ Client-Server Architecture:
 
 Client (Frontend): React.js application
 Server (Backend): Node.js with Express.js
-Database: MongoDB or PostgreSQL
+Database: MongoDB
 Authentication: Auth0
-AI Integration: Google’s Gemini API for sentiment analysis and personalized recommendations
+AI Integration: TBD - OpenAI or Google’s Gemini API for sentiment analysis and personalized recommendations
 Hosting: Cloud services like AWS or Google Cloud
 2. Main Components and Data Flow
 User Authentication
