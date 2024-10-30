@@ -10,10 +10,10 @@
 * Legislation Tracking
 * Custom Notifications and Alerts
 * Local Market Insights
+* Personalized Recommendations
 
 ### AI-Enhanced Features
 * Predictive Performance Analysis
 * Impact Analysis
 * Sentiment Analysis
-* Personalized Recommendations
 * Automated Q&A and Chatbots
