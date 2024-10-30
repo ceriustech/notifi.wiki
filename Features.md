@@ -1,4 +1,4 @@
-# AI-Enhanced Features
+# Features
 
 ## Predictive Performance Analysis
 **Functionality**: AI algorithms analyze historical data, including past voting records, public statements, and endorsements, to predict how a candidate might perform if elected.
