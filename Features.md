@@ -19,7 +19,7 @@
 **Example**: "Recent sentiment analysis indicates a positive shift in public opinion towards Senator Jane Doe after her speech on climate change."
 
 ## Personalized Recommendations
-**Functionality**: AI provides tailored content and notifications based on user preferences and behavior within the app.
+**Functionality**: Provides tailored content and notifications based on user preferences and behavior within the app.
 **User Benefit**: Ensures users receive relevant information and stay engaged with the platform.
 
 **Example**: "Based on your interest in healthcare policy, you may want to follow Candidate Sarah Lee, who has recently proposed significant healthcare reforms."
