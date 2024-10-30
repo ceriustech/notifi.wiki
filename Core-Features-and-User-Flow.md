@@ -20,7 +20,7 @@
 
 **Functionality**:
 * **Profile Page**: Detailed profile of Senator Jane Doe, including:
-  ***Basic Info**: Name, office, party affiliation, contact information.
+*  ***Basic Info**: Name, office, party affiliation, contact information.
 * **Voting Record**: List of recent votes with a brief description and how the senator voted.
 * **Stances on Issues**: Summarized views on key issues (e.g., healthcare, education, environment).
 * **Endorsements**: Information on endorsements received from organizations and other politicians.
